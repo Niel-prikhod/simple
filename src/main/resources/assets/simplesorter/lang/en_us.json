@@ -1,0 +1,13 @@
+{
+  "itemGroup.simplesorter": "Example Mod Tab",
+  "block.simplesorter.example_block": "Example Block",
+  "item.simplesorter.example_item": "Example Item",
+
+  "simplesorter.configuration.title": "simple_sorter Configs",
+  "simplesorter.configuration.section.simplesorter.common.toml": "simple_sorter Configs",
+  "simplesorter.configuration.section.simplesorter.common.toml.title": "simple_sorter Configs",
+  "simplesorter.configuration.items": "Item List",
+  "simplesorter.configuration.logDirtBlock": "Log Dirt Block",
+  "simplesorter.configuration.magicNumberIntroduction": "Magic Number Text",
+  "simplesorter.configuration.magicNumber": "Magic Number"
+}
